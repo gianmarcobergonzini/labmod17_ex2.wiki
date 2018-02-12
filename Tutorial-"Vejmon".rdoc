@@ -1,0 +1,24 @@
+Passaggio 1
+https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex2/master/img/tutorial/vite%20/1cilindro%20e%20spirale.png
+
+Ho inizialmente posizionato all’origine degli assi un cilindro di altezza e di raggio della vite. Con le stesse dimensioni ho posizionato una spirale con le stesse dimensioni e posizioni del cilindro. 
+
+Passaggio 2
+https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex2/master/img/tutorial/vite%20/2cut%20per%20spirale.png
+
+Attivando gli snap per i vertici e con il comando “CUT” ho ricalcato la forma della spirale sulla superficie esterna del cilindro .
+
+Passaggio 3
+https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex2/master/img/tutorial/vite%20/3chamfer.png
+
+Ho selezionato il profilo appena ricalcato dalla spirale (che ho cancellato dopo aver ricalcato) e con il comando “CHAMFER” ho creato la base delle filettature della vite
+
+Passaggio 4
+https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex2/master/img/tutorial/vite%20/4seleziona%20facce.png
+
+Ho selezionato solo le facce appena create, ovvero quelle che andranno poi a generare la filettatura della vite. 
+
+Passaggio 5
+https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex2/master/img/tutorial/vite%20/5estrudi.png
+
+Ho poi dato un volume alle facce appena generate con il comando “estrudi” e con il comando TurboSmooth ho ottenuto la forma finale della vite 
